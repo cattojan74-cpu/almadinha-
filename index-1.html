@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Al Madina Construction Materials – Kot Addu</title>
+<style>
+:root{--blue:#1d4ed8;--blue2:#2563eb;--bg:#f4f7fb;--card:#fff;--ink:#1f2937;--mut:#64748b;--line:#e2e8f0;--dark:#111827;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f172a;--card:#1e293b;--ink:#e5e7eb;--mut:#94a3b8;--line:#334155}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+.wrap{max-width:1100px;margin:auto;padding:0 16px}
+header{position:sticky;top:0;z-index:20;background:var(--dark);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{font-weight:800;font-size:1.05rem}.logo b{color:#60a5fa}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav a{color:#cbd5e1;text-decoration:none;padding:8px 10px;border-radius:8px;font-size:.9rem;white-space:nowrap}
+nav a:hover{background:#1f2937;color:#fff}
+.hero{background:linear-gradient(135deg,#0b1d4d,var(--blue) 60%,#3b82f6);color:#fff;padding:56px 0 64px}
+.hero h1{font-size:clamp(1.8rem,6vw,3rem);margin:0 0 10px;line-height:1.15}
+.hero p{max-width:560px;opacity:.92;margin:0 0 22px}
+.btn{display:inline-block;border:0;cursor:pointer;background:var(--blue2);color:#fff;padding:12px 20px;border-radius:10px;font-weight:700;font-size:1rem;text-decoration:none;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}
+.btn.wa{background:#16a34a}.btn.ghost{background:transparent;border:2px solid #fff}.btn.sm{padding:9px 14px;font-size:.9rem}.btn.red{background:#dc2626}
+section{padding:44px 0}
+h2{font-size:1.6rem;margin:0 0 6px}h2+p{color:var(--mut);margin:0 0 22px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.25s;animation:up .5s both}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(0,0,0,.12)}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.pimg{height:150px;display:flex;align-items:center;justify-content:center;font-size:64px;background:linear-gradient(135deg,#dbeafe,#93c5fd);position:relative}
+.pimg img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;top:10px;right:10px;font-size:.75rem;font-weight:700;padding:3px 9px;border-radius:99px;background:#16a34a;color:#fff}
+.badge.out{background:#dc2626}
+.pb{padding:14px}.pb h3{margin:0 0 4px;font-size:1.05rem}.pb p{margin:0 0 10px;color:var(--mut);font-size:.88rem}
+.price{font-size:1.25rem;font-weight:800;color:var(--blue2)}.price small{font-weight:500;color:var(--mut);font-size:.8rem}
+.row{display:flex;gap:8px;align-items:center;margin-top:10px}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;font-size:1rem;background:var(--card);color:var(--ink);font-family:inherit}
+.qty{width:76px;flex:none;text-align:center}
+.ur{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Noto Naskh Arabic",Tahoma,serif;direction:rtl;line-height:1.9}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}.tools input{flex:1;min-width:200px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:99px;cursor:pointer;white-space:nowrap;font-size:.9rem}
+.chip.on{background:var(--blue2);color:#fff;border-color:var(--blue2)}
+.offer{background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff;border:0;padding:18px}
+.offer h3{margin:0 0 6px}.offer p{margin:0}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line);font-size:.92rem}th{background:var(--dark);color:#fff}
+.tw{overflow-x:auto}
+.rev{padding:16px}.stars{color:#f59e0b;letter-spacing:2px}
+.two{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.about{background:var(--card);border-radius:16px;padding:20px;border:1px solid var(--line)}
+footer{background:var(--dark);color:#cbd5e1;padding:26px 0;text-align:center;font-size:.9rem}
+footer a{color:#60a5fa;cursor:pointer}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;background:#16a34a;color:#fff;border-radius:99px;padding:14px 18px;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.3);animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+#adm{position:fixed;inset:0;background:var(--bg);z-index:50;overflow:auto;display:none;padding-top:env(safe-area-inset-top,0px)}
+#adm.open{display:block}
+.pan{padding:16px 0 80px}.f{display:grid;gap:10px;margin:10px 0 16px}.f label{font-size:.85rem;color:var(--mut)}
+.li{display:flex;gap:8px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:8px}
+.li span{flex:1;font-size:.92rem}
+.tabs{display:flex;gap:8px;margin:14px 0;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">🏗️ Al <b>Madina</b></div>
+<nav><a href="#home">Home · ہوم</a><a href="#products">Products · مصنوعات</a><a href="#prices">Prices · ریٹ</a><a href="#offers">Offers · آفرز</a><a href="#reviews">Reviews · رائے</a><a href="#contact">Contact · رابطہ</a></nav></div></header>
+
+<div class="hero" id="home"><div class="wrap">
+<h1 id="hName">Al Madina Construction Materials</h1><div class="ur" style="font-size:1.6rem;margin-bottom:10px">المدینہ کنسٹرکشن میٹیریلز</div>
+<p>Quality cement, steel, bricks, tiles, sand and gravel at fair prices. Kot Addu’s trusted building materials shop, near Al Noor City.</p><p class="ur">معیاری سیمنٹ، سریا، اینٹ، ٹائل، ریت اور بجری مناسب ریٹ پر۔ کوٹ ادو کی قابلِ اعتماد دکان، النور سٹی کے قریب۔</p>
+<a class="btn" href="#products">View Products · مصنوعات دیکھیں</a> <a class="btn ghost" id="heroWa" target="_blank" rel="noopener">WhatsApp Us · واٹس ایپ کریں</a>
+</div></div>
+
+<section id="about"><div class="wrap"><h2>About Our Shop<span class="ur" style="display:block;font-size:1.25rem">ہماری دکان کے بارے میں</span></h2><p>Your one stop for everything you need to build. / تعمیر کی ہر چیز ایک ہی جگہ۔</p>
+<div class="two"><div class="about"><p id="aboutTxt"></p><p class="ur">المدینہ کنسٹرکشن میٹیریلز کوٹ ادو اور آس پاس کے علاقوں میں گھروں، دکانوں اور بڑے منصوبوں کے لیے معیاری تعمیراتی سامان فراہم کرتی ہے۔</p><p>✅ Genuine brands &nbsp; ✅ Fair rates &nbsp; ✅ Delivery on request</p><p class="ur">✅ اصلی برانڈ &nbsp; ✅ مناسب ریٹ &nbsp; ✅ آرڈر پر ڈیلیوری</p></div>
+<div class="about"><b>Owners / مالکان:</b> <span id="owners"></span><br><b>Business / کاروبار:</b> Construction Materials Shop / تعمیراتی سامان کی دکان<br><b>Location / مقام:</b> Kot Addu, Punjab, Pakistan / کوٹ ادو، پنجاب، پاکستان</div></div></div></section>
+
+<section id="products"><div class="wrap"><h2>Our Construction Products<span class="ur" style="display:block;font-size:1.25rem">ہماری تعمیراتی مصنوعات</span></h2><p>Choose a product, set quantity and order on WhatsApp. / چیز چنیں، مقدار لکھیں اور واٹس ایپ پر آرڈر کریں۔</p>
+<div class="tools"><input id="q" type="search" placeholder="🔍 Search / تلاش کریں (cement, tiles, سیمنٹ...)"></div>
+<div class="chips" id="chips"></div><br><div class="grid" id="grid"></div></div></section>
+
+<section id="prices" style="background:var(--card)"><div class="wrap"><h2>Product Prices<span class="ur" style="display:block;font-size:1.25rem">ریٹ لسٹ</span></h2><p>Prices are in PKR and can change with the market. Call to confirm. / ریٹ روپوں میں ہیں اور مارکیٹ کے ساتھ بدل سکتے ہیں۔ تصدیق کے لیے کال کریں۔</p>
+<div class="tw"><table><thead><tr><th>Product<br>چیز</th><th>Price<br>ریٹ</th><th>Unit<br>پیمانہ</th><th>Stock<br>اسٹاک</th></tr></thead><tbody id="ptab"></tbody></table></div></div></section>
+
+<section id="offers"><div class="wrap"><h2>Special Offers<span class="ur" style="display:block;font-size:1.25rem">خصوصی آفرز</span></h2><p>Save more when you order through our website or WhatsApp. / ہماری ویب سائٹ یا واٹس ایپ سے آرڈر کریں اور زیادہ بچت کریں۔</p><div class="grid" id="offerGrid"></div></div></section>
+
+<section id="reviews" style="background:var(--card)"><div class="wrap"><h2>Customer Reviews<span class="ur" style="display:block;font-size:1.25rem">گاہکوں کی رائے</span></h2><p>What our customers say. / ہمارے گاہک کیا کہتے ہیں۔</p><div class="grid">
+<div class="card rev"><div class="stars">★★★★★</div><p>Good quality cement and delivery on time. Very honest shop.</p><p class="ur">اچھا معیاری سیمنٹ اور وقت پر ڈیلیوری۔ بہت ایماندار دکان۔</p><b>– Contractor, Kot Addu</b></div>
+<div class="card rev"><div class="stars">★★★★★</div><p>Best rates for tiles and steel in the area. Highly recommended.</p><p class="ur">علاقے میں ٹائل اور سریا کے بہترین ریٹ۔ بھرپور سفارش۔</p><b>– Home owner</b></div>
+<div class="card rev"><div class="stars">★★★★☆</div><p>Bricks and sand always available. Staff is helpful.</p><p class="ur">اینٹ اور ریت ہمیشہ دستیاب۔ عملہ مددگار ہے۔</p><b>– Builder, Al Noor City</b></div></div></div></section>
+
+<section id="contact"><div class="wrap"><h2>Contact Us &amp; Shop Location<span class="ur" style="display:block;font-size:1.25rem">رابطہ اور دکان کا پتہ</span></h2><p>Visit us or message us anytime. / کسی بھی وقت تشریف لائیں یا پیغام بھیجیں۔</p>
+<div class="two"><div class="about">📞 <b id="cPhone"></b><br>📍 <span id="cAddr"></span><br>🕘 <span id="cHours"></span><br><br>
+<a class="btn wa" id="cWa" target="_blank" rel="noopener">💬 Chat on WhatsApp / واٹس ایپ پر بات کریں</a></div>
+<div class="about"><h3 style="margin-top:0">📍 Find Our Shop / دکان تلاش کریں</h3><p>Kot Addu, near Al Noor City. / کوٹ ادو، النور سٹی کے قریب۔</p><a class="btn" id="map" target="_blank" rel="noopener">Open in Google Maps / گوگل میپ کھولیں</a> <a class="btn wa" id="dir" target="_blank" rel="noopener">Get Directions / راستہ دیکھیں</a></div></div></div></section>
+
+<footer><div class="wrap">© <span id="yr"></span> <span id="fName"></span> · Kot Addu, Pakistan<br><a id="admLink">Owner Login / مالک لاگ ان</a></div></footer>
+<a class="fab" id="fab" target="_blank" rel="noopener">💬 WhatsApp / واٹس ایپ</a>
+
+<div id="adm"><div class="wrap pan">
+<div class="row" style="justify-content:space-between"><h2>⚙️ Admin Dashboard</h2><button class="btn red sm" id="admClose">Close</button></div>
+<div class="tabs"><button class="chip on" data-t="tp">Products</button><button class="chip" data-t="ts">Shop Info</button><button class="chip" data-t="to">Offers</button></div>
+<div id="tp"><div id="plist"></div><h3 id="fTitle">Add new product</h3>
+<div class="f"><input id="pn" placeholder="Product name"><select id="pc"></select><textarea id="pd" rows="2" placeholder="Description"></textarea>
+<input id="pp" type="number" placeholder="Price (PKR)"><input id="pu" placeholder="Unit (per bag, per ton, per piece)">
+<select id="pa"><option value="1">In stock</option><option value="0">Out of stock</option></select>
+<label>Product image (optional)</label><input id="pi" type="file" accept="image/*">
+<button class="btn" id="psave">Save product</button><button class="btn sm red" id="pcancel" style="display:none">Cancel edit</button></div></div>
+<div id="ts" style="display:none"><div class="f"><label>Shop name</label><input id="sn"><label>Owners</label><input id="so"><label>WhatsApp number (country code, no +, e.g. 923001234567)</label><input id="sp"><label>Address</label><input id="sa"><label>Opening hours</label><input id="sh"><label>About text</label><textarea id="sb" rows="3"></textarea><button class="btn" id="ssave">Save shop info</button></div></div>
+<div id="to" style="display:none"><div id="olist"></div><h3>Add offer</h3><div class="f"><input id="ot" placeholder="Offer title"><textarea id="ox" rows="2" placeholder="Offer details"></textarea><button class="btn" id="osave">Add offer</button></div></div>
+<button class="btn red sm" id="reset">Reset everything to sample data</button>
+</div></div>
+
+<script>
+const KEY="almadina_v1",CATS=["Cement","Tiles","Taso","Gravel","Sand","Bricks","Steel Bars","Other"];
+const EM={Cement:"🏗️",Tiles:"🟦",Taso:"🪨",Gravel:"⛰️",Sand:"🏖️",Bricks:"🧱","Steel Bars":"🔩",Other:"🧰"};
+const DEF={shop:{name:"Al Madina Construction Materials",owners:"Muhammad Afzal & Zeeshan Ali / محمد افضل اور ذیشان علی",phone:"923092899180",addr:"Near Al Noor City, Kot Addu, Punjab, Pakistan / النور سٹی کے قریب، کوٹ ادو، پنجاب",hours:"6:00 AM – Maghrib (sunset) / صبح 6 بجے سے مغرب تک",about:"Al Madina Construction Materials supplies quality building materials for homes, shops and big projects in Kot Addu and nearby areas."},
+products:[
+{id:1,name:"Cement (50kg)",cat:"Cement",desc:"Strong grey cement for walls, roofs and floors.",price:1550,unit:"per bag",av:1,img:""},
+{id:2,name:"Floor Tiles",cat:"Tiles",desc:"Glossy, easy to clean tiles for rooms and kitchens.",price:30,unit:"per tile",av:1,img:""},
+{id:3,name:"Taso (Tasso)",cat:"Taso",desc:"Strong taso for flooring and boundary work.",price:10,unit:"per piece",av:1,img:""},
+{id:4,name:"Gravel (Bajri)",cat:"Gravel",desc:"Clean crushed gravel for concrete and roofs.",price:100,unit:"per cubic ft",av:1,img:""},
+{id:5,name:"Sand (Ret)",cat:"Sand",desc:"Fine clean sand for plaster and masonry.",price:1000,unit:"per rickshaw",av:1,img:""},
+{id:6,name:"First Class Bricks",cat:"Bricks",desc:"Well baked strong bricks. Best for walls.",price:14,unit:"per piece",av:1,img:""},
+{id:7,name:"Steel Bars (Saria)",cat:"Steel Bars",desc:"Grade 60 deformed steel bars for roofs and columns.",price:240,unit:"per kg",av:1,img:""}],
+offers:[{id:3,title:"Website & WhatsApp Offer",tu:"ویب سائٹ اور واٹس ایپ آفر",text:"Order through our website or WhatsApp number and get: sand rickshaw for Rs 900 (instead of Rs 1000) and bricks at Rs 13.8 each.",u:"ہماری ویب سائٹ یا واٹس ایپ نمبر سے آرڈر کریں تو ریت کا رکشہ 900 روپے (بجائے 1000) اور اینٹ 13.8 روپے فی عدد۔"},{id:1,title:"Bulk Cement Deal",tu:"سیمنٹ کی تھوک آفر",text:"Buy 100+ bags and get a special rate. Ask on WhatsApp.",u:"100 سے زیادہ بوریاں لیں تو خاص ریٹ۔ واٹس ایپ پر پوچھیں۔"},{id:2,title:"Free Delivery",tu:"مفت ڈیلیوری",text:"Free delivery within Kot Addu on big orders.",u:"بڑے آرڈر پر کوٹ ادو میں مفت ڈیلیوری۔"}]};
+let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!S||!S.products)S=JSON.parse(JSON.stringify(DEF));
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){alert("Storage full. Use a smaller image.")}};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const money=n=>"Rs "+Number(n).toLocaleString("en-PK");
+const U={1:["سیمنٹ (50 کلو)","مضبوط گرے سیمنٹ، دیواروں، چھتوں اور فرش کے لیے۔"],2:["فرش کی ٹائل","چمکدار اور صاف کرنے میں آسان ٹائل، کمروں اور باورچی خانے کے لیے۔"],3:["ٹسو","فرش اور باؤنڈری کے کام کے لیے مضبوط ٹسو۔"],4:["بجری","کنکریٹ اور چھت کے لیے صاف کچلی ہوئی بجری۔"],5:["ریت","پلستر اور چنائی کے لیے باریک صاف ریت۔"],6:["اول درجہ اینٹ","اچھی پکی ہوئی مضبوط اینٹ، دیواروں کے لیے بہترین۔"],7:["سریا","چھتوں اور کالموں کے لیے گریڈ 60 سریا۔"]};
+const UN={"per bag":"فی بوری","per tile":"فی ٹائل","per piece":"فی عدد","per cubic ft":"فی کیوبک فٹ","per rickshaw":"فی رکشہ","per kg":"فی کلو","per ton":"فی ٹن","per sq ft":"فی مربع فٹ"};
+const CU={All:"سب",Cement:"سیمنٹ",Tiles:"ٹائل",Taso:"ٹسو",Gravel:"بجری",Sand:"ریت",Bricks:"اینٹ","Steel Bars":"سریا",Other:"دیگر"};
+let cat="All",edit=null;
+const waLink=t=>"https://wa.me/"+S.shop.phone+"?text="+encodeURIComponent(t);
+
+function shop(){const s=S.shop;
+$("hName").textContent=s.name;$("fName").textContent=s.name;$("owners").textContent=s.owners;$("aboutTxt").textContent=s.about;
+$("cPhone").textContent="+"+s.phone;$("cAddr").textContent=s.addr;$("cHours").textContent=s.hours;
+const hi=waLink("Assalam o Alaikum! I want to know about your products.");
+["heroWa","cWa","fab"].forEach(i=>$(i).href=hi);
+$("map").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("Al Noor City, Kot Addu, Punjab, Pakistan");
+$("dir").href="https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent("Al Noor City, Kot Addu, Punjab, Pakistan");
+document.title=s.name+" – Kot Addu";$("yr").textContent=new Date().getFullYear()}
+
+function chips(){$("chips").innerHTML=["All",...CATS].map(c=>`<button class="chip ${c===cat?"on":""}" data-c="${c}">${c}${CU[c]?" · "+CU[c]:""}</button>`).join("")}
+
+function grid(){const q=$("q").value.toLowerCase().trim();
+const list=S.products.filter(p=>(cat==="All"||p.cat===cat)&&(p.name+p.desc+p.cat+(U[p.id]||[]).join(" ")).toLowerCase().includes(q));
+$("grid").innerHTML=list.length?list.map((p,i)=>`<div class="card" style="animation-delay:${i*50}ms"><div class="pimg">${p.img?`<img src="${p.img}" alt="${esc(p.name)}">`:EM[p.cat]||"🧰"}<span class="badge ${p.av?"":"out"}">${p.av?"In stock · دستیاب":"Out of stock · ختم"}</span></div>
+<div class="pb"><h3>${esc(p.name)}${U[p.id]?`<div class="ur" style="font-size:1.05rem">${U[p.id][0]}</div>`:""}</h3><p>${esc(p.desc)}${U[p.id]?`<span class="ur" style="display:block">${U[p.id][1]}</span>`:""}</p><div class="price">${p.price?money(p.price):"Call for price / ریٹ کے لیے کال کریں"} <small>${esc(p.unit)}${UN[p.unit]?" / "+UN[p.unit]:""}</small></div>
+<div class="row"><input class="qty" type="number" min="1" value="1" id="q${p.id}"><button class="btn wa sm" style="flex:1" data-o="${p.id}">Order on WhatsApp<br><span class="ur">واٹس ایپ پر آرڈر</span></button></div></div></div>`).join(""):"<p>No products found.</p>";
+$("ptab").innerHTML=S.products.map(p=>`<tr><td>${esc(p.name)}${U[p.id]?`<br><span class="ur">${U[p.id][0]}</span>`:""}</td><td>${p.price?money(p.price):"Call / کال کریں"}</td><td>${esc(p.unit)}${UN[p.unit]?`<br><span class="ur">${UN[p.unit]}</span>`:""}</td><td>${p.av?"✅ Available / دستیاب":"❌ Out / ختم"}</td></tr>`).join("")}
+
+function offers(){$("offerGrid").innerHTML=S.offers.map(o=>`<div class="card offer"><h3>🔥 ${esc(o.title)}${o.tu?`<div class="ur">${esc(o.tu)}</div>`:""}</h3><p>${esc(o.text)}</p>${o.u?`<p class="ur" style="margin-top:6px">${esc(o.u)}</p>`:""}</div>`).join("")||"<p>No offers right now.</p>"}
+
+function order(id){const p=S.products.find(x=>x.id==id),n=Math.max(1,parseInt($("q"+id).value)||1);
+let m=`Assalam o Alaikum! I want to order from ${S.shop.name}:\n\nProduct: ${p.name}${U[p.id]?" ("+U[p.id][0]+")":""}\nQuantity: ${n} (${p.unit})\n`;
+if(p.price)m+=`Price: ${money(p.price)} ${p.unit}\nEstimated total: ${money(p.price*n)}\n`;
+m+=`\nShop: ${S.shop.name}\nPhone: +${S.shop.phone}\nPlease confirm availability and delivery.`;
+window.open(waLink(m),"_blank")}
+
+document.addEventListener("click",e=>{const t=e.target;
+if(t.dataset.c){cat=t.dataset.c;chips();grid()}
+if(t.dataset.o)order(t.dataset.o);
+if(t.dataset.t){document.querySelectorAll(".tabs .chip").forEach(c=>c.classList.toggle("on",c===t));["tp","ts","to"].forEach(i=>$(i).style.display=i===t.dataset.t?"block":"none")}
+if(t.dataset.e)startEdit(+t.dataset.e);
+if(t.dataset.d&&confirm("Delete this product?")){S.products=S.products.filter(p=>p.id!=t.dataset.d);save();all();alist()}
+if(t.dataset.od){S.offers=S.offers.filter(o=>o.id!=t.dataset.od);save();all();alist()}});
+$("q").addEventListener("input",grid);
+
+/* Admin */
+$("admLink").onclick=()=>{const pin=prompt("Enter owner PIN (default: 1234)");if(pin==="1234"||pin===S.pin){$("adm").classList.add("open");fillAdmin();alist()}else if(pin!==null)alert("Wrong PIN")};
+$("admClose").onclick=()=>$("adm").classList.remove("open");
+$("pc").innerHTML=CATS.map(c=>`<option>${c}</option>`).join("");
+function fillAdmin(){const s=S.shop;$("sn").value=s.name;$("so").value=s.owners;$("sp").value=s.phone;$("sa").value=s.addr;$("sh").value=s.hours;$("sb").value=s.about}
+function alist(){$("plist").innerHTML=S.products.map(p=>`<div class="li"><span>${esc(p.name)} – ${p.price?money(p.price):"no price"}</span><button class="btn sm" data-e="${p.id}">Edit</button><button class="btn sm red" data-d="${p.id}">Delete</button></div>`).join("");
+$("olist").innerHTML=S.offers.map(o=>`<div class="li"><span>${esc(o.title)}</span><button class="btn sm red" data-od="${o.id}">Delete</button></div>`).join("")}
+function startEdit(id){const p=S.products.find(x=>x.id===id);edit=id;$("pn").value=p.name;$("pc").value=p.cat;$("pd").value=p.desc;$("pp").value=p.price;$("pu").value=p.unit;$("pa").value=p.av;$("fTitle").textContent="Edit product";$("pcancel").style.display="block";$("pn").scrollIntoView()}
+function clearForm(){edit=null;["pn","pd","pp","pu","pi"].forEach(i=>$(i).value="");$("fTitle").textContent="Add new product";$("pcancel").style.display="none"}
+$("pcancel").onclick=clearForm;
+function readImg(f){return new Promise(r=>{if(!f)return r(null);const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,500/im.width),c=document.createElement("canvas");c.width=im.width*k;c.height=im.height*k;c.getContext("2d").drawImage(im,0,0,c.width,c.height);r(c.toDataURL("image/jpeg",.7))};im.src=fr.result};fr.readAsDataURL(f)})}
+$("psave").onclick=async()=>{const name=$("pn").value.trim();if(!name)return alert("Please enter product name");
+const img=await readImg($("pi").files[0]);
+const d={name,cat:$("pc").value,desc:$("pd").value.trim(),price:+$("pp").value||0,unit:$("pu").value.trim()||"per piece",av:+$("pa").value};
+if(edit){const p=S.products.find(x=>x.id===edit);Object.assign(p,d);if(img)p.img=img}
+else S.products.push({id:Date.now(),img:img||"",...d});
+save();clearForm();all();alist()};
+$("ssave").onclick=()=>{Object.assign(S.shop,{name:$("sn").value,owners:$("so").value,phone:$("sp").value.replace(/\D/g,""),addr:$("sa").value,hours:$("sh").value,about:$("sb").value});save();all();alert("Saved")};
+$("osave").onclick=()=>{if(!$("ot").value.trim())return;S.offers.push({id:Date.now(),title:$("ot").value,text:$("ox").value});$("ot").value=$("ox").value="";save();all();alist()};
+$("reset").onclick=()=>{if(confirm("Delete all changes and restore sample data?")){S=JSON.parse(JSON.stringify(DEF));save();all();fillAdmin();alist()}};
+function all(){shop();chips();grid();offers()}
+all();
+</script>
+</body>
+</html>
